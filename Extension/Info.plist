@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Rich Quick Look Preview</string>
+	<key>CFBundleExecutable</key>
+	<string>RichQLPreview</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.richquicklook.app.preview</string>
+	<key>CFBundleName</key>
+	<string>Rich Quick Look Preview</string>
+	<key>CFBundlePackageType</key>
+	<string>XPC!</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0b1</string>
+	<key>CFBundleVersion</key>
+	<string>1.0b1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionAttributes</key>
+		<dict>
+			<key>QLIsDataBasedPreview</key>
+			<true/>
+			<key>QLSupportedContentTypes</key>
+			<array>
+				<string>com.richquicklook.restructuredtext</string>
+				<string>org.python.restructuredtext</string>
+				<string>net.daringfireball.markdown</string>
+				<string>net.ia.markdown</string>
+				<string>com.unknown.md</string>
+				<string>dyn.ah62d4rv4ge81g6xy</string>
+			</array>
+			<key>QLSupportsSearchableItems</key>
+			<false/>
+		</dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.quicklook.preview</string>
+		<key>NSExtensionPrincipalClass</key>
+		<string>PreviewProvider</string>
+	</dict>
+</dict>
+</plist>
